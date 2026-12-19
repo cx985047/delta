@@ -19,12 +19,12 @@ List the tools, versions, credentials, and accounts required.
 
 ## Usage
 
-Provide setup commands and an example workflow for each major tool.
+Provide setup commands and an example workflow for each major tool. TBC
 
 ## Contributing
 
-Describe how to submit improvements or additions.
+Describe how to submit improvements or additions. TBC
 
 ## License
 
-Link to the repository’s license.
+[MIT](https://opensource.org/licenses/MIT)
